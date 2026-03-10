@@ -1,0 +1,26 @@
+{
+  "name": "expense-tracker-mcp",
+  "version": "1.0.0",
+  "description": "Google Sheets Expense Tracker MCP Server for tracking and settling business trip expenses",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "watch": "tsc --watch",
+    "dev": "npm run build && npm start",
+    "test": "node --test dist/**/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "googleapis": "^128.0.0",
+    "google-auth-library": "^9.6.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8",
+    "chrono-node": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}

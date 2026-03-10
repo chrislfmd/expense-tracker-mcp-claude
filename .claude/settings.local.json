@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(timeout 5 npm start:*)",
+      "Bash(timeout 3 npm start:*)"
+    ]
+  }
+}
